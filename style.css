@@ -8,7 +8,10 @@
 /* Card colors for each section: change them here */
 body { --card: #234a78; --accent: #f6cf7a; }
 body[data-section="U.S. History"] { --card: #234a78; --accent: #f6cf7a; }
-body[data-section="World History"] { --card: #7a3427; --accent: #f8d98c; }
+body[data-section="Ancient World"] { --card: #7a4a16; --accent: #ffdc8c; }
+body[data-section="European History"] { --card: #5b3a78; --accent: #f3d59a; }
+body[data-section="Asian History"] { --card: #8a2f33; --accent: #ffd98f; }
+body[data-section="Africa, Middle East & the Americas"] { --card: #1f6148; --accent: #ffd98f; }
 
 body {
   background: #1e1712;
