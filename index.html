@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>History Trivia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="icon" href="icon-192.png" />
+  <meta name="theme-color" content="#1e1712" />
+  <meta name="apple-mobile-web-app-title" content="History Trivia" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>History Trivia</h1>
+      <p class="subtitle">Family Game Night: U.S. &amp; World History</p>
+    </header>
+
+    <section class="controls">
+      <div class="mode-toggle">
+        <button id="mode-flash" class="mode-button active">Flash Card</button>
+        <button id="mode-mc" class="mode-button">Multiple Choice</button>
+      </div>
+
+      <div class="category-select">
+        <select id="section" aria-label="U.S. or World">
+          <option value="all">U.S. &amp; World</option>
+        </select>
+        <select id="topic" aria-label="Era">
+          <option value="all">All Eras</option>
+        </select>
+      </div>
+
+      <div class="utility-buttons">
+        <button id="btn-prev">⟵ Prev</button>
+        <button id="btn-next">Next ⟶</button>
+        <button id="btn-shuffle">Shuffle ✨</button>
+      </div>
+    </section>
+
+    <main class="card">
+      <div class="card-tag" id="tag"></div>
+      <div class="card-question" id="question">Loading questions…</div>
+      <div id="flashcard-answer" class="card-answer hidden"></div>
+      <div id="mc-options" class="mc-options hidden"></div>
+      <button id="btn-reveal" class="reveal-button hidden">Reveal Answer</button>
+    </main>
+
+    <footer class="app-footer">
+      <span id="progress"></span>
+      <span id="score" class="hidden"></span>
+      <span id="offline"></span>
+      <button id="btn-reset" class="hidden">Reset score</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
